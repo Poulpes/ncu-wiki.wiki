@@ -1,22 +1,7 @@
-```
-   TO UPDATE AFTER REUNION - VENTILATION /USAGE - ENR QUARTIER / RESEAU / PROD / CONSO
-```
-
 Nous proposons de manipuler les ressources suivantes:
 
-- [enrQuartierMois](#enrquartiermois)
-- [enrQuartierAnnee](#enrquartierannee)
-- [enrReseauMois](#enrreseaumois)
-- [enrReseauAnnee](#enrreseauannee)
 - [suiviMois](#suiviMois)
 - [suiviAnnee](#suiviAnnee)
-- [consoMois](#consoMois)
-- [consoAnnee](#consoAnnee)
-
-
-**En fait, peut-être enrQuartierMois et enrReseauMois ne diffère que par une ou 2 clés ! Ne faudrait-il pas mieux alors faire 2 types de ressource `suiviMois` et `suiviAnnee` ?**
-
-
 
 ### enrQuartierMois
 
