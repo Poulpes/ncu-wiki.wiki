@@ -74,6 +74,10 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
   "tauxOccupation": "85-90%",
 }
 ```
+Les figures suivantes illustrent le mapping de la ressource suiviMois.
+!Dahsboard(images/suiviMois_mapping_dashboard.png)
+
+
 
 ### suiviAnnee
 
