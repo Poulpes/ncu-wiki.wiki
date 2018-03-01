@@ -1,0 +1,67 @@
+#Ressources Prod
+
+## prodLotMois
+
+`prodLotMois` décrit les informations de production mensuelle d'un lot par type de production. Cette ressource est utilisée:
+
+- dans la carte de détail de production d'un lot de l'onglet _Production par lot_ en vue mois
+- pour les barres des graphiques en vue Mois de l'onglet _Production par lot_
+
+La structure attendue pour cette ressource est la suivante:
+
+```
+{
+  "annee": "2017",
+  "mois": "4",
+  "lot": "3 Log",
+  "numeroLot": "3",
+  "categorie": "Logement",
+  "toutType": {
+    "net": { "reel": "984", "cible": "1026" },
+    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "electrique": {
+    "net": { "reel": "480", "cible": "500" },
+    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "thermique": {
+    "net": { "reel": "504", "cible": "526" },
+    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+  }
+}
+```
+
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+
+## prodLotAnnee
+
+`prodLotAnnee` décrit les informations de consommation annuelle d'un lot par usage. Elle est "identique" à la ressource `prodLotMois` mais les données sont aggrégées sur l'année. Cette ressource est utilisée:
+
+- dans la carte de détail de consommation d'un lot de l'onglet _Production par lot_ en vue Année
+- pour les barres des graphiques en vue Année de l'onglet _Production par lot_
+
+La structure attendue pour cette ressource est la suivante:
+
+```
+{
+  "annee": "2017",
+  "lot": "3 Log",
+  "numeroLot": "3",
+  "categorie": "Logement",
+  "toutType": {
+    "net": { "reel": "984", "cible": "1026" },
+    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "electrique": {
+    "net": { "reel": "480", "cible": "500" },
+    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "thermique": {
+    "net": { "reel": "504", "cible": "526" },
+    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+  }
+}
+```
+
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+
