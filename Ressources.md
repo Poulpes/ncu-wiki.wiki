@@ -7,9 +7,9 @@ Nous proposons de manipuler les ressources suivantes:
 
 `suiviMois` décrit les informations de suivi des objectifs par mois en termes d'ENR par quartier, ENR par réseau de chaleur, de production d'énergie et de consommation d'énergie. Cette ressource est utilisée:
 
-- dans la carte de suivi des objectifs mensuels de l'onglet Tableau de Bord
-- dans les cartes de suivi des objectifs mensuels des 4 onglets de Suivi des Objectifs (Taux ENR quartier, Taux énergie réseau de chaleur, Production par lot, Consommation par lot)
-- pour les barres des graphiques en vue Mois des onglets Taux ENR quartier et Taux énergie réseau de chaleur
+- dans la carte de suivi des objectifs mensuels de l'onglet _Tableau de Bord_
+- dans les cartes de suivi des objectifs mensuels des 4 onglets de _Suivi des Objectifs_ (_Taux ENR quartier_, _Taux énergie réseau de chaleur_, _Production par lot_, _Consommation par lot_)
+- pour les barres des graphiques en vue Mois des onglets _Taux ENR quartier_ et _Taux énergie réseau de chaleur_
 
 La structure attendue pour cette ressource est la suivante:
 
@@ -77,48 +77,48 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
 
 ### suiviAnnee
 
-`suiviAnnee` décrit les infos de suivi par année en termes d'ENR par quartier, ENR par réseau de chaleur, de production d'énergie et de consommation d'énergie:
+De façon analogue, à `suiviMois`, `suiviAnnee` décrit les informations de suivi des objectifs annuels en termes d'ENR par quartier, ENR par réseau de chaleur, de production d'énergie et de consommation d'énergie. Cette ressource est utilisée:
+
+- dans la carte de suivi des objectifs annuels de l'onglet _Tableau de Bord_
+- dans les cartes de suivi des objectifs annuels des 4 onglets de _Suivi des Objectifs_ (_Taux ENR quartier_, _Taux énergie réseau de chaleur_, _Production par lot_, _Consommation par lot_)
+- pour les barres des graphiques en vue Annee des onglets _Taux ENR quartier_ et _Taux énergie réseau de chaleur_
+
+La structure attendue pour cette ressource est la suivante:
+
 ```
 {
-  annee: 2017, // Integer
-  objectif: 70, // Integer [0..100]
-  arbreSauves: 15.4, // Réel positif
-  tauxCO2: -6, // Reel
-  economieLogement: 54,
-  enrQuartier: {
-    taux: {reel: 32, cible: 34}, // Entiers compris entre [0..100],
-    rt2012: {reel: 32, cible: 34}, // Entiers compris entre [0..100] même chose que le taux ?,
-    prod: { reel: 660, cible: 657 }, // Entiers positifs
-    ecarts: { meteo: 1, occupation: 0, performance: 1 } // Entiers relatifs
+  "annee": "2017",
+  "objectif": "70",
+  "arbreSauves": "15.4"
+  "emissionCO2Evitee": "-6"
+  "economieLogement": "54",
+  "enrQuartier": {
+    "taux": {"reel": "32", "cible": "34"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  enrReseau: {
-    taux: {reel: 32, cible: 34}, // Entiers compris entre [0..100],
-    rt2012: {reel: 32, cible: 34}, // Entiers compris entre [0..100] même chose que le taux ?,
-    prod: { reel: 660, cible: 657 }, // Entiers positifs
-    ecarts: { meteo: 1, occupation: 0, performance: 1 } // Entiers relatifs
+  "enrReseau": {
+    "taux": {"reel": "32", "cible": "34"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  conso: {
-    toutUsage: {reel: 239, cible: 1367}, // Entiers positifs
-    parUsage: {
-      eclairage: {reel: 239, cible: 1367}, // Entiers positifs
-      auxiliaire: {reel: 139, cible: 1357}, // Entiers positifs
-      eauChaude: {reel: 139, cible: 1357}, // Entiers positifs
-      chauffage: {reel: 139, cible: 1357}, // Entiers positifs
-      refroidissement: {reel: 139, cible: 1357}, // Entiers positifs
-      usage_spec: {reel: 139, cible: 1357} // Entiers positifs
-    }
+  "conso": {
+    "net": {"reel": "239", "cible": "1367"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  prod: { reel: 660, cible: 657 }, //Entiers positifs
-  factureLogement: { reel: 42, cible: 45 }, // Entiers positifs
-  factureCommerceM2: { reel: 13, cible: 15 }, // Entiers positifs
-  factureBureauM2: { reel: 5, cible: 5 }, // Entiers positifs
-  picElectrique: { value: 146, date: "2017-05-11T09:00:00.000Z"},// Entier positif et DateTime
-  picThermique: { value: 266, date: "2017-05-11T09:00:00.000Z"},// Entier positif et DateTime
-  tauxOccupation: '85-90%', // String
+  "prod": {
+    "net": {"reel": "239", "cible": "1367"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "factureLogement": { "reel": "42", "cible": "45" },
+  "factureCommerceM2": { "reel": "13", "cible": "15" },
+  "factureBureauM2": { "reel": "5", "cible": "5" },
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
+  "tauxOccupation": "85-90%",
 }
 ```
 
-**La data incomplète est présentée sous forme `null` et non pas comme une absence de data**. (cf. [enrQuartierMois](#enrquartiermois)).
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retrounées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+
 
 ### consoMois
 
