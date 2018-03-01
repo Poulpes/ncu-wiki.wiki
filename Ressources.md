@@ -76,7 +76,7 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
 ```
 Les figures suivantes illustrent le mapping de la ressource suiviMois.
 
-[/images/suiviMois_mapping_dashboard.png]
+[[/images/suiviMois_mapping_dashboard.png]]
 
 
 
