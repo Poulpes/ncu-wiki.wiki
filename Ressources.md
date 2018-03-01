@@ -12,37 +12,68 @@ Nous proposons de manipuler les ressources suivantes:
 - pour les barres des graphiques en vue Mois des onglets Taux ENR quartier et Taux énergie réseau de chaleur
 
 La structure attendue pour cette ressource est la suivante:
+
 ```
 {
-  'annee': 2017, // Integer
-  'mois': 4, // Integer, mois indexé à partir de 1
-  'objectif': 70, // Integer [0..100]
-  'enrQuartier': {
-    'taux': {'reel': 32, 'cible': 34}, // Entiers compris entre [0..100],
-    'ecarts': { 'meteo': 1, 'occupation': 0, 'performance': 1 } // Entiers relatifs
+  "annee": "2017",
+  "mois": "4",
+  "objectif": "70",
+  "enrQuartier": {
+    "taux": {"reel": "32", "cible": "34"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  'enrReseau': {
-    'taux': {'reel': 32, 'cible': 34}, // Entiers compris entre [0..100],
-    'ecarts': { 'meteo': 1, 'occupation': 0, 'performance': 1 } // Entiers relatifs
+  "enrReseau": {
+    "taux": {"reel": "32", "cible": "34"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  'conso': {
-    'net': {'reel': 239, 'cible': 1367}, // Entiers positifs
-    'ecarts': { 'meteo': 1, 'occupation': 0, 'performance': 1 } // Entiers relatifs
+  "conso": {
+    "net": {"reel": "239", "cible": "1367"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  'prod': {
-    'net': {'reel': 239, 'cible': 1367}, // Entiers positifs
-    'ecarts': { 'meteo': 1, 'occupation': 0, 'performance': 1 } // Entiers relatifs
+  "prod": {
+    "net": {"reel": "239", "cible": "1367"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
-  'factureLogement': { 'reel': 42, 'cible': 45 }, // Entiers positifs
-  'factureCommerceM2': { 'reel': 13, 'cible': 15 }, // Entiers positifs
-  'factureBureauM2': { 'reel': 5, 'cible': 5 }, // Entiers positifs
-  'picElectrique': { 'value': 146, 'date': "2017-05-11T09:00:00.000Z"},// Entier positif et DateTime
-  'picThermique': { 'value': 266, 'date': "2017-05-11T09:00:00.000Z"},// Entier positif et DateTime
-  'tauxOccupation': "85-90%", // String
+  "factureLogement": { "reel": "42", "cible": "45" },
+  "factureCommerceM2": { "reel": "13", "cible": "15" },
+  "factureBureauM2": { "reel": "5", "cible": "5" },
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
+  "tauxOccupation": "85-90%",
 }
 ```
 
-**La data incomplète est présentée sous forme `null` et non pas comme une absence de data**. (cf. [enrQuartierMois](#enrquartiermois)).
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retrounées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes. Par exemple:
+
+```
+{
+  "annee": "2017",
+  "mois": "4",
+  "objectif": "70",
+  "enrQuartier": {
+    "taux": {"reel": "null", "cible": "34"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "enrReseau": {
+    "taux": {"reel": "32", "cible": "34"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "conso": {
+    "net": {"reel": "239", "cible": "null"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "prod": {
+    "net": {"reel": "null", "cible": "null"},
+    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+  },
+  "factureLogement": { "reel": "42", "cible": "45" },
+  "factureCommerceM2": { "reel": "13", "cible": "15" },
+  "factureBureauM2": { "reel": "5", "cible": "5" },
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
+  "tauxOccupation": "85-90%",
+}
+```
 
 ### suiviAnnee
 
