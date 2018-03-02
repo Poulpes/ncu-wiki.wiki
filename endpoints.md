@@ -16,5 +16,5 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 
 | Endpoint | Method | Auth | Description |
 | -------- | ------ | ---- | ----------- |
-| auth/login | `POST` | No | Envoi de l'`email` et `password` pour la connexion à l'app |
+| auth/login | POST | No | Envoi |
 
