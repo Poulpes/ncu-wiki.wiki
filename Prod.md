@@ -1,5 +1,3 @@
-#Ressources Prod
-
 ## prodLotMois
 
 `prodLotMois` décrit les informations de production mensuelle d'un lot par type de production. Cette ressource est utilisée:

@@ -7,8 +7,8 @@ L'app prévoit uniquement une action de Login. La création d'utilisateurs, le r
 - l'utilisateur se rend sur l'app et arrive sur le composant de Log In
 - Il renseigne son `email` et son `password`
 - L'app de front post une requête `base_url/auth/login` avec `email` et `password` en corps de requête
-- En cas d'échec, le serveur répond avec une erreur (cf. )
-- En cas de success, le serveur répond avec la ressource `User` et un `token`
+- En cas d'échec, le serveur répond avec une erreur
+- En cas de success, le serveur répond avec la ressource `User` et un `token`.
 
 Ce token est stocké dans le `localStorage` du navigateur de l'utilisateur et ré-utilisé pour tous les autres calls au Backend.
 

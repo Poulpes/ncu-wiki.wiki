@@ -1,5 +1,3 @@
-#Ressources Conso
-
 ## consoLotMois
 
 `consoLotMois` décrit les informations de consommation mensuelle d'un lot par usage. Cette ressource est utilisée:

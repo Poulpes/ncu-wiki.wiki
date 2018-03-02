@@ -1,5 +1,3 @@
-#Ressources Suivi
-
 ## suiviMois
 
 `suiviMois` décrit les informations de suivi des objectifs par mois en termes d'ENR par quartier, ENR par réseau de chaleur, de production d'énergie et de consommation d'énergie. Cette ressource est utilisée:
@@ -72,7 +70,7 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
 }
 ```
 
-**Cette remarque s'applique notamment aux ressource dans le future.** Par exemple, en février 20187, les données réelles de suivis pour le mois de Juin 2010 ne sont pas encore disponibles mais les données cibles, elles, le sont. La ressource suiviMois pour Juin 2020 sera donc retournée telle que décrite ci-dessous:
+**Cette remarque s'applique notamment aux ressource dans le future.** Par exemple, en février 2018, les données réelles de suivis pour le mois de Juin 2020 ne sont pas encore disponibles mais les données cibles, elles, le sont. La ressource suiviMois pour Juin 2020 sera donc retournée telle que décrite ci-dessous:
 
 ```
 {
