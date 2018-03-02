@@ -8,7 +8,7 @@ Aucun call direct à l'API Urban Power n'est réalisé par le frontend. Le front
 
 La documentation reprend les principaux éléments suivants:
 
-- [Stack Technique Frontend  ](#stack-technique)
+- [Stack Technique Frontend](#stack-technique)
 - [Getting Started](#getting-started)
 - [Remarques Génerales](remarques)
 - [Authentification](authentification)
