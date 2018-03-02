@@ -1,4 +1,8 @@
-[Home](Home)
-[Remarques Génerales](remarques)
-[Authentification](authentification)
-[Endpoints](endpoints)
+
+- [Home](Home)
+
+- [Remarques Génerales](remarques)
+
+- [Authentification](authentification)
+
+- [Endpoints](endpoints)
