@@ -8,7 +8,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 - [consoLotAnnee](Conso#consolotannee)
 - [prodLotMois](Prod#prodlotmois)
 - [prodLotAnnee](Prod#prodlotannee)
-- Ressources de mix énergétiques à définir
+- Ressources de mix énergétiques (_à définir_)
 
 
 ## Liste des enpoints utilisés
@@ -25,6 +25,19 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 | [`base_url/consoLotAnnee`](#endpoints_base_url-consolotannee) | Retourne les ressources `consoLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
 | [`base_url/prodLotMois`](#endpoints_base_url-prodlotmois) | Retourne les ressources `prodLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
 | [`base_url/prodLotAnnee`](#endpoints_base_url-prodlotannee) | Retourne les ressources `prodLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
+
+## Gestion des erreurs
+
+L'application de front gère les erreurs de la façon suivante:
+
+- Erreur `401` (Unauthorized)
+> Cette erreur est renvoyée par le backend lorsqu'une requête nécessitant une authorization est envoyée par l'app de front avec un token erroné ou null. <br> Lors d'une erreur 400, l'utilisateur est redirigé vers la page de Login.
+
+- Erreur `400` (Bad Request) au Login
+> Dans le cas d'une erreur 400 retournée par le backend suite à une requête d'[authentification](#endpoints_base_url-auth-login), l'utilisateur est redirigé vers la page de Login.
+
+- Autres cas (`400`, `500`, `404`, etc.)
+> Les autres types d'erreurs renvoient l'utilisateur sur une page d'erreur. Cette page d'erreur invite l'utilisateur à recharger la page et contacter une adresse mail en cas de persistance du problème.
 
 
 ## base_url/auth/login
@@ -56,14 +69,10 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 
 **Notes**
 
-- La clé `user` de JSON retourné correspond aux infos de l'utilisateur. Elle contient une clé `apiKey` qui sera utilisé comme `token` de tous les autres calls aux backend. Voir [Authentification](authentification)
+- La clé `user` retournée correspond aux infos de l'utilisateur. Elle contient une clé `apiKey` qui sera utilisé comme `token` de tous les autres calls aux backend. Voir [Authentification](authentification)
 - la clé `conig` permet de récupérer des paramètres globaux pour l'application.
   - `objectif` correspond à l'objectif d'ENR global du projet.
-  - `firstDate` renvoie la première date disponible. C'est à dire la plus ancienne date pour laquelle le backend dispose de valeurs. Au dela de cette date, il ne sert à rien de requêter le backend et l'app de front ne propose pas de "naviguer" au dela de cette date.
-
-**Erreurs**
-
-En cas d'erreur, le backend répond avec un code HTTP `400` et code erreur `BAD REQUEST`.
+  - `firstDate` renvoie la première date disponible. C'est à dire la plus ancienne date pour laquelle le backend dispose de valeurs. Pour les dates antérieures à cette date, il ne sert à rien de requêter le backend. De la même manière, l'app de front ne propose pas de "naviguer" au dela de cette date.
 
 
 ## base_url/suiviMois
