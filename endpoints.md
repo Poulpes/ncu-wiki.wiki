@@ -26,19 +26,6 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 | [`base_url/prodLotMois`](#endpoints_base_url-prodlotmois) | Retourne les ressources `prodLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
 | [`base_url/prodLotAnnee`](#endpoints_base_url-prodlotannee) | Retourne les ressources `prodLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
 
-## Gestion des erreurs
-
-L'application de front gère les erreurs de la façon suivante:
-
-- Erreur `401` (Unauthorized)
-> Cette erreur est renvoyée par le backend lorsqu'une requête nécessitant une authorization est envoyée par l'app de front avec un token erroné ou null. <br> Lors d'une erreur 400, l'utilisateur est redirigé vers la page de Login.
-
-- Erreur `400` (Bad Request) au Login
-> Dans le cas d'une erreur 400 retournée par le backend suite à une requête d'[authentification](#endpoints_base_url-auth-login), l'utilisateur est redirigé vers la page de Login.
-
-- Autres cas (`400`, `500`, `404`, etc.)
-> Les autres types d'erreurs renvoient l'utilisateur sur une page d'erreur. Cette page d'erreur invite l'utilisateur à recharger la page et contacter une adresse mail en cas de persistance du problème.
-
 
 ## base_url/auth/login
 

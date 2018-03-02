@@ -34,6 +34,19 @@ Les données d'énergie sont exprimées en KWh, MWh avec une vurgule ou non. Tou
 
 - Pour l’année en cours, les données disponibles vont jusqu’au dernier mois disponible, à savoir le mois M-1.
 
+## Gestion des erreurs
+
+L'application de front gère les erreurs de la façon suivante:
+
+- Erreur `401` (Unauthorized)
+> Cette erreur est renvoyée par le backend lorsqu'une requête nécessitant une authorization est envoyée par l'app de front avec un token erroné ou null. <br> Lors d'une erreur 400, l'utilisateur est redirigé vers la page de Login.
+
+- Erreur `400` (Bad Request) au Login
+> Dans le cas d'une erreur 400 retournée par le backend suite à une requête d'[authentification](#endpoints_base_url-auth-login), l'utilisateur est redirigé vers la page de Login.
+
+- Autres cas (`400`, `500`, `404`, etc.)
+> Les autres types d'erreurs renvoient l'utilisateur sur une page d'erreur. Cette page d'erreur invite l'utilisateur à recharger la page et contacter une adresse mail en cas de persistance du problème.
+
 
 ## Usage, Energie, Lots
 
