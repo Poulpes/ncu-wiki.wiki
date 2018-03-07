@@ -32,9 +32,9 @@ La structure attendue pour cette ressource est la suivante:
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
   "factureBureauM2": { "reel": "5", "cible": "5" },
-  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
-  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
-  "tauxOccupation": "85-90%",
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"},
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"},
+  "tauxOccupation": "85"
 }
 ```
 
@@ -64,9 +64,9 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
   "factureBureauM2": { "reel": "5", "cible": "5" },
-  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
-  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
-  "tauxOccupation": "85-90%",
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"},
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"},
+  "tauxOccupation": "85"
 }
 ```
 
@@ -96,9 +96,9 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
   "factureLogement": { "reel": "null", "cible": "45" },
   "factureCommerceM2": { "reel": "null", "cible": "15" },
   "factureBureauM2": { "reel": "null", "cible": "5" },
-  "picElectrique": { "value": "null", "date": "null"}
-  "picThermique": { "value": "null", "date": "null"}
-  "tauxOccupation": "null",
+  "picElectrique": { "value": "null", "date": "null"},
+  "picThermique": { "value": "null", "date": "null"},
+  "tauxOccupation": "null"
 }
 ```
 
@@ -148,9 +148,9 @@ La structure attendue pour cette ressource est la suivante:
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
   "factureBureauM2": { "reel": "5", "cible": "5" },
-  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
-  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
-  "tauxOccupation": "85-90%",
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"},
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"},
+  "tauxOccupation": "85"
 }
 ```
 
