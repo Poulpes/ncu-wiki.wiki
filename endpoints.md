@@ -85,19 +85,19 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
   "objectif": "70",
   "enrQuartier": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "prod": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
@@ -156,19 +156,19 @@ Lorsque l'année est en cours, tous les mois n'ont pas été calculés mais les 
   "objectif": "70",
   "enrQuartier": {
     "taux": {"reel": "-", "cible": "34"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "enrReseau": {
     "taux": {"reel": "-", "cible": "34"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "conso": {
     "net": {"reel": "-", "cible": "1367"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "prod": {
     "net": {"reel": "-", "cible": "1367"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "factureLogement": { "reel": "-", "cible": "45" },
   "factureCommerceM2": { "reel": "-", "cible": "15" },
@@ -207,19 +207,19 @@ Lorsque l'année correspond à l'année de la `firstDate`, certains mois ne sont
   "economieLogement": "54",
   "enrQuartier": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "prod": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
@@ -277,19 +277,19 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
   "economieLogement": "-",
   "enrQuartier": {
     "taux": {"reel": "-", "cible": "34"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "enrReseau": {
     "taux": {"reel": "-", "cible": "34"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "conso": {
     "net": {"reel": "-", "cible": "1367"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "prod": {
     "net": {"reel": "-", "cible": "1367"},
-    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
+    "ecarts": []
   },
   "factureLogement": { "reel": "-", "cible": "45" },
   "factureCommerceM2": { "reel": "-", "cible": "15" },
