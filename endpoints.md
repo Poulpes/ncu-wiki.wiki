@@ -114,7 +114,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/suiviMois/annee` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `annee` (REQUIRED) : Annee demandée.<br>Exemple: `?annee=2017` |
 | **Description** | Retourne les ressources [`suiviMois`](suivis#suivimois) d'une année spécifiée via les `params` |
@@ -187,7 +187,7 @@ Lorsque l'année correspond à l'année de la `firstDate`, certains mois ne sont
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/suiviAnnee` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `annee` (REQUIRED) : Année demandée.<br>Exemple: `?annee=2017` |
 | **Description** | Retourne une ressource [`suiviAnnee`](suivis#suiviannee) pour une année spécifiée via les `params` |
@@ -236,7 +236,7 @@ Lorsque l'année correspond à l'année de la `firstDate`, certains mois ne sont
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/suiviAnnees` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Description** | Retourne les ressources [`suiviAnnee`](suivis#suiviannee) pour les années de 2018 à 2018 |
 
@@ -305,7 +305,7 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/consoLotMois` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `mois` (REQUIRED) : Numéro du mois demandé. _Les mois démarrent à 1 (Janvier)_<br>`annee` (REQUIRED) : Annee du mois demandé.<br>Exemple: `?annee=2019&mois=4` |
 | **Description** | Retourne les ressources [`consoLotMois`](conso#consolotmois) de tous les lots du projet pour un mois spécifié via les `params` |
@@ -345,7 +345,7 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/consoLotAnnee` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `annee` (REQUIRED) : Année demandée.<br>Exemple: `?annee=2019` |
 | **Description** | Retourne les ressources [`consoLotAnnee`](conso#consolotannee) de tous les lots du projet pour une année spécifiée via les `params` |
@@ -385,7 +385,7 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/prodLotMois` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `mois` (REQUIRED) : Numéro du mois demandé. _Les mois démarrent à 1 (Janvier)_<br>`annee` (REQUIRED) : Annee du mois demandé.<br>Exemple: `?annee=2019&mois=4` |
 | **Description** | Retourne les ressources [`prodLotMois`](prod#prodlotmois) de tous les lots du projet pour un mois spécifié via les `params` |
@@ -426,7 +426,7 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/prodLotAnnee` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `annee` (REQUIRED) : Année demandée.<br>Exemple: `?annee=2019` |
 | **Description** | Retourne les ressources [`prodLotAnnee`](prod#prodlotannee) de tous les lots du projet pour une année spécifiée via les `params` |
