@@ -48,8 +48,8 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
     "apiKey": "MDA0***MDBm",
   },
   "config": {
-    "objectif": "70"
-    "firstDate": "2018-05-11T09:00:00.000Z"
+    "objectif": "70",
+    "firstDate": "2018-05-11T09:00:00.000Z",
   }
 }
 ```
@@ -102,9 +102,9 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
   "factureBureauM2": { "reel": "5", "cible": "5" },
-  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
-  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
-  "tauxOccupation": "85-90%",
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"},
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"},
+  "tauxOccupation": "85"
 }
 ```
 
@@ -173,9 +173,9 @@ Lorsque l'année est en cours, tous les mois n'ont pas été calculés mais les 
   "factureLogement": { "reel": "null", "cible": "45" },
   "factureCommerceM2": { "reel": "null", "cible": "15" },
   "factureBureauM2": { "reel": "null", "cible": "5" },
-  "picElectrique": { "value": "null", "date": "null"}
-  "picThermique": { "value": "null", "date": "null"}
-  "tauxOccupation": "null",
+  "picElectrique": { "value": "null", "date": "null"},
+  "picThermique": { "value": "null", "date": "null"},
+  "tauxOccupation": "null"
 }
 ```
 
@@ -224,9 +224,9 @@ Lorsque l'année correspond à l'année de la `firstDate`, certains mois ne sont
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
   "factureBureauM2": { "reel": "5", "cible": "5" },
-  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"}
-  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"}
-  "tauxOccupation": "85-90%",
+  "picElectrique": { "value": "146", "date": "2017-05-11T09:00:00.000Z"},
+  "picThermique": { "value": "266", "date": "2017-05-11T09:00:00.000Z"},
+  "tauxOccupation": "85"
 }
 ```
 
@@ -294,9 +294,9 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
   "factureLogement": { "reel": "null", "cible": "45" },
   "factureCommerceM2": { "reel": "null", "cible": "15" },
   "factureBureauM2": { "reel": "null", "cible": "5" },
-  "picElectrique": { "value": "null", "date": "null"}
-  "picThermique": { "value": "null", "date": "null"}
-  "tauxOccupation": "null",
+  "picElectrique": { "value": "null", "date": "null"},
+  "picThermique": { "value": "null", "date": "null"},
+  "tauxOccupation": "null"
 }
 ```
 
