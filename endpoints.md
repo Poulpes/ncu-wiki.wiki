@@ -16,7 +16,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 
 | Endpoint | Description |
 | -------- | ----------- |
-| [`base_url/auth/login`](#base_urlauthlogin) | Envoi de l'`email` et `password` pour la connexion à l'app. |
+| [`base_url/auth/login`](#base_urlauthlogin) | Envoi du `username` et `password` pour la connexion à l'app. |
 | [`base_url/suiviMois`](#base_urlsuivimois) | Retourne une ressource `suiviMois` pour un mois spécifié via les `params` |
 | [`base_url/suiviMois/annee`](#base_urlsuivimoisannee) | Retourne les ressources `suiviMois` d'une année spécifiée via les `params` |
 | [`base_url/suiviAnnee`](#base_urlsuiviannee) | Retourne une ressource `suiviAnnee` pour une année spécifiée via les `params` |
@@ -34,8 +34,8 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 | **Endpoint** | `base_url/auth/login` |
 | **Authorization** | NO |
 | **Method** | `POST` |
-| **Body** | ```{ 'email': 'thomas@poulpe.co', 'password': '123456' }``` |
-| **Description** | Envoi de l'`email` et `password` pour la connexion à l'app. |
+| **Body** | ```{ 'username': 'thomas', 'password': '123456' }``` |
+| **Description** | Envoi du `username` et `password` pour la connexion à l'app. |
 
 **Exemple de réponse**
 
@@ -44,7 +44,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
   "user": {
     "firstName": "poulpe",
     "lastName": "ncu",
-    "email": "thomas@poulpe.co",
+    "username": "ncu",
     "apiKey": "MDA0***MDBm",
   },
   "config": {
@@ -56,7 +56,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 
 **Notes**
 
-- La clé `user` retournée correspond aux infos de l'utilisateur. Elle contient une clé `apiKey` qui sera utilisé comme `token` de tous les autres calls aux backend. Voir [Authentification](authentification)
+- La clé `user` retournée correspond aux infos de l'utilisateur. Elle contient une clé `apiKey` qui sera utilisé comme `apiKey` de tous les autres calls aux backend. Voir [Authentification](authentification)
 - la clé `conig` permet de récupérer des paramètres globaux pour l'application.
   - `objectif` correspond à l'objectif d'ENR global du projet.
   - `firstDate` renvoie la première date disponible. C'est à dire la plus ancienne date pour laquelle le backend dispose de valeurs. Pour les dates antérieures à cette date, il ne sert à rien de requêter le backend. De la même manière, l'app de front ne propose pas de "naviguer" au dela de cette date.
@@ -67,7 +67,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 |  |  |
 | --- | --- |
 | **Endpoint** | `base_url/suiviMois` |
-| **Authorization** | `'Authorization': 'Bearer $token'` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
 | **Method** | `GET` |
 | **Params** | `mois` (REQUIRED) : Numéro du mois demandé. _Les mois démarrent à 1 (Janvier)_<br>`annee` (REQUIRED) : Annee du mois demandé.<br>Exemple: `?annee=2019&mois=4` |
 | **Description** | Retourne une ressource [`suiviMois`](suivis#suivimois) pour un mois spécifié via les `params` |
