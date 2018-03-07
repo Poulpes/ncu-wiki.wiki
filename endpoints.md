@@ -19,12 +19,12 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 | [`base_url/auth/login`](#base_urlauthlogin) | Envoi de l'`email` et `password` pour la connexion à l'app. |
 | [`base_url/suiviMois`](#base_urlsuivimois) | Retourne une ressource `suiviMois` pour un mois spécifié via les `params` |
 | [`base_url/suiviMois/annee`](#base_urlsuivimoisannee) | Retourne les ressources `suiviMois` d'une année spécifiée via les `params` |
-| [`base_url/suiviAnnee`](#endpoints_base_url-suiviannee) | Retourne une ressource `suiviAnnee` pour une année spécifiée via les `params` |
-| [`base_url/suiviAnnees`](#endpoints_base_url-suiviannees) | Retourne les ressources `suiviAnnee` pour les années de 2018 à 2018 |
-| [`base_url/consoLotMois`](#endpoints_base_url-consolotmois) | Retourne les ressources `consoLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
-| [`base_url/consoLotAnnee`](#endpoints_base_url-consolotannee) | Retourne les ressources `consoLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
-| [`base_url/prodLotMois`](#endpoints_base_url-prodlotmois) | Retourne les ressources `prodLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
-| [`base_url/prodLotAnnee`](#endpoints_base_url-prodlotannee) | Retourne les ressources `prodLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
+| [`base_url/suiviAnnee`](#base_urlsuiviannee) | Retourne une ressource `suiviAnnee` pour une année spécifiée via les `params` |
+| [`base_url/suiviAnnees`](#base_urlsuiviannees) | Retourne les ressources `suiviAnnee` pour les années de 2018 à 2018 |
+| [`base_url/consoLotMois`](#base_urlconsolotmois) | Retourne les ressources `consoLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
+| [`base_url/consoLotAnnee`](#base_urlconsolotannee) | Retourne les ressources `consoLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
+| [`base_url/prodLotMois`](#base_urlprodlotmois) | Retourne les ressources `prodLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
+| [`base_url/prodLotAnnee`](#base_urlprodlotannee) | Retourne les ressources `prodLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
 
 
 ## base_url/auth/login
