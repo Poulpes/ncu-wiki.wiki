@@ -16,7 +16,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 
 | Endpoint | Description |
 | -------- | ----------- |
-| [`base_url/auth/login`](#endpoints_base_url-auth-login) | Envoi de l'`email` et `password` pour la connexion à l'app. |
+| [`base_url/auth/login`](#base_url-auth-login) | Envoi de l'`email` et `password` pour la connexion à l'app. |
 | [`base_url/suiviMois`](#endpoints_base_url-suivimois) | Retourne une ressource `suiviMois` pour un mois spécifié via les `params` |
 | [`base_url/suiviMois/annee`](#endpoints_base_url/suivimois-annee) | Retourne les ressources `suiviMois` d'une année spécifiée via les `params` |
 | [`base_url/suiviAnnee`](#endpoints_base_url-suiviannee) | Retourne une ressource `suiviAnnee` pour une année spécifiée via les `params` |
