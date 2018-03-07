@@ -24,6 +24,8 @@ Frontend réalisé en React.js à partir du boilerplate: [create-react-app](http
 - Routing: [React Router](https://github.com/ReactTraining/react-router)
 - Data Storage and Management: [Redux](https://github.com/reactjs/redux), [Redux Saga](https://github.com/redux-saga/redux-saga)
 - Call Ajax: [Axios](https://github.com/axios/axios)
+- Styles : [Styled Components](https://github.com/styled-components/styled-components)
+- Graphiques : SVG, [d3-shape](https://github.com/d3/d3-shape), [d3-scale](https://github.com/d3/d3-scale)
 
 
 ## Getting Started
