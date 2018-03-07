@@ -16,40 +16,42 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutUsage": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "eclairage": {
     "net": { "reel": "4", "cible": "6" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "auxiliaire": {
     "net": { "reel": "40", "cible": "10" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "eauChaudeSanitaire": {
     "net": { "reel": "400", "cible": "450" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "chauffage": {
     "net": { "reel": "400", "cible": "450" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"autre": "2" }]
   },
   "refroidissement": {
     "net": { "reel": "40", "cible": "10" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"autre": "2" }]
   },
   "usageSpecifique": {
     "net": { "reel": "100", "cible": "100" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"facteurX": "2" }]
   }
 }
 ```
 
-Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.
 
 La figure suivante illustre le mapping de la ressource consoLotMois sur l'onglet _Consommation par lot_.
 
 [[/images/consoLotMois_mapping_conso.png]]
+
+Pour chaque usage (`toutUsage`, `eclairage`, `auxiliaire`, `etc.`), le backend renvoie un tableau des facteurs d'écarts. Un facteur d'écart est répésenté par une clé et une valeur. Par exemple: `"meteo": "1"`. Le backend pourra renvoyer différents facteurs d'écart types par usage. En revanche, pour un mois donné et un type d'usage donné (exemple: "eauChaudeSanitaire"), tous les lots disposeront des mêmes facteurs d'écarts.
 
 
 ## consoLotAnnee
@@ -69,34 +71,36 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutUsage": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "eclairage": {
     "net": { "reel": "4", "cible": "6" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "auxiliaire": {
     "net": { "reel": "40", "cible": "10" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"facteurX": "2" }]
   },
   "eauChaudeSanitaire": {
     "net": { "reel": "400", "cible": "450" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"facteurX": "2" }]
   },
   "chauffage": {
     "net": { "reel": "400", "cible": "450" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "refroidissement": {
     "net": { "reel": "40", "cible": "10" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "usageSpecifique": {
     "net": { "reel": "100", "cible": "100" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   }
 }
 ```
 
-Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.
+
+Pour chaque usage (`toutUsage`, `eclairage`, `auxiliaire`, `etc.`), le backend renvoie un tableau des facteurs d'écarts. Un facteur d'écart est répésenté par une clé et une valeur. Par exemple: `"meteo": "1"`. Le backend pourra renvoyer différents facteurs d'écart types par usage. En revanche, pour une année donnée et un type d'usage donné (exemple: "eauChaudeSanitaire"), tous les lots disposeront des mêmes facteurs d'écarts.
 

@@ -10,11 +10,9 @@ base_url/endpoint?params
 
 Avec:
 
-- `base_url`: Composée d'une racine `root_url` et d'un numéro de version du backend `vX`, sous la forme `root_url/vX`. Ces éléments sont paramétrables dans l'app dans le fichier `backendService.js`.
-- `endpoint?params`: Les endpoints sont décrits ci-dessous et sont regroupés dans le fichier `backendService.js`.
+- `base_url`: Cet élément sera paramétrable dans l'app dans le fichier `app_config.js`.
+- `endpoint?params`: Les endpoints sont décrits ci-dessous et sont regroupés dans le fichier `api.js`.
 
-
-Les paramètres de la `base_url` (`root_url` et `vX`) pourront facilement être modifiés lors de la mise en production et des évolutions du backend.
 
 ## Formats
 
@@ -26,7 +24,7 @@ Les paramètres de la `base_url` (`root_url` et `vX`) pourront facilement être 
 Les données d'énergie sont exprimées en KWh, MWh avec une vurgule ou non. Tous ces formats ont été définis par Embix dans les maquettes [Invision](https://projects.invisionapp.com/d/main#/projects/12375710) du projet.
 
 
-**Les absences de données, les erreurs pour certains point de mesures ou pour certains attributs sont affichés `null`**. Autrement dit, si le backend ne dispose pas de data ou que la data est incomplète, il répond avec les ressources demandées mises à `null`.
+**Les absences de données, les erreurs pour certains point de mesures ou pour certains attributs sont affichés `-`**. Autrement dit, si le backend ne dispose pas de data ou que la data est incomplète, il répond avec les ressources demandées mises à `-`.
 
 ## Période de calcul, période en cours
 

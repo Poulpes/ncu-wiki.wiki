@@ -38,7 +38,7 @@ La structure attendue pour cette ressource est la suivante:
 }
 ```
 
-Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes. Par exemple:
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes. Par exemple:
 
 ```
 {
@@ -46,7 +46,7 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
   "mois": "4",
   "objectif": "70",
   "enrQuartier": {
-    "taux": {"reel": "null", "cible": "34"},
+    "taux": {"reel": "-", "cible": "34"},
     "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
   "enrReseau": {
@@ -54,11 +54,11 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
     "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
   "conso": {
-    "net": {"reel": "239", "cible": "null"},
+    "net": {"reel": "239", "cible": "-"},
     "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
   "prod": {
-    "net": {"reel": "null", "cible": "null"},
+    "net": {"reel": "-", "cible": "-"},
     "ecarts": { "meteo": "1", "occupation": "0", "performance": "1" }
   },
   "factureLogement": { "reel": "42", "cible": "45" },
@@ -78,27 +78,27 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
   "mois": "6",
   "objectif": "70",
   "enrQuartier": {
-    "taux": {"reel": "null", "cible": "34"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "taux": {"reel": "-", "cible": "34"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "enrReseau": {
-    "taux": {"reel": "null", "cible": "34"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "taux": {"reel": "-", "cible": "34"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "conso": {
-    "net": {"reel": "null", "cible": "45"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "net": {"reel": "-", "cible": "45"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "prod": {
-    "net": {"reel": "null", "cible": "23"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "net": {"reel": "-", "cible": "23"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
-  "factureLogement": { "reel": "null", "cible": "45" },
-  "factureCommerceM2": { "reel": "null", "cible": "15" },
-  "factureBureauM2": { "reel": "null", "cible": "5" },
-  "picElectrique": { "value": "null", "date": "null"},
-  "picThermique": { "value": "null", "date": "null"},
-  "tauxOccupation": "null"
+  "factureLogement": { "reel": "-", "cible": "45" },
+  "factureCommerceM2": { "reel": "-", "cible": "15" },
+  "factureBureauM2": { "reel": "-", "cible": "5" },
+  "picElectrique": { "value": "-", "date": "-"},
+  "picThermique": { "value": "-", "date": "-"},
+  "tauxOccupation": "-"
 }
 ```
 
@@ -154,4 +154,4 @@ La structure attendue pour cette ressource est la suivante:
 }
 ```
 
-Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.

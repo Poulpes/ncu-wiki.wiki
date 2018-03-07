@@ -155,27 +155,27 @@ Lorsque l'année est en cours, tous les mois n'ont pas été calculés mais les 
   "mois": "6",
   "objectif": "70",
   "enrQuartier": {
-    "taux": {"reel": "null", "cible": "34"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "taux": {"reel": "-", "cible": "34"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "enrReseau": {
-    "taux": {"reel": "null", "cible": "34"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "taux": {"reel": "-", "cible": "34"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "conso": {
-    "net": {"reel": "null", "cible": "1367"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "net": {"reel": "-", "cible": "1367"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "prod": {
-    "net": {"reel": "null", "cible": "1367"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "net": {"reel": "-", "cible": "1367"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
-  "factureLogement": { "reel": "null", "cible": "45" },
-  "factureCommerceM2": { "reel": "null", "cible": "15" },
-  "factureBureauM2": { "reel": "null", "cible": "5" },
-  "picElectrique": { "value": "null", "date": "null"},
-  "picThermique": { "value": "null", "date": "null"},
-  "tauxOccupation": "null"
+  "factureLogement": { "reel": "-", "cible": "45" },
+  "factureCommerceM2": { "reel": "-", "cible": "15" },
+  "factureBureauM2": { "reel": "-", "cible": "5" },
+  "picElectrique": { "value": "-", "date": "-"},
+  "picThermique": { "value": "-", "date": "-"},
+  "tauxOccupation": "-"
 }
 ```
 
@@ -272,31 +272,31 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
 {
   "annee": "2020",
   "objectif": "70",
-  "arbreSauves": "null"
-  "emissionCO2Evitee": "null"
-  "economieLogement": "null",
+  "arbreSauves": "-"
+  "emissionCO2Evitee": "-"
+  "economieLogement": "-",
   "enrQuartier": {
-    "taux": {"reel": "null", "cible": "34"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "taux": {"reel": "-", "cible": "34"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "enrReseau": {
-    "taux": {"reel": "null", "cible": "34"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "taux": {"reel": "-", "cible": "34"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "conso": {
-    "net": {"reel": "null", "cible": "1367"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "net": {"reel": "-", "cible": "1367"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
   "prod": {
-    "net": {"reel": "null", "cible": "1367"},
-    "ecarts": { "meteo": "null", "occupation": "null", "performance": "null" }
+    "net": {"reel": "-", "cible": "1367"},
+    "ecarts": { "meteo": "-", "occupation": "-", "performance": "-" }
   },
-  "factureLogement": { "reel": "null", "cible": "45" },
-  "factureCommerceM2": { "reel": "null", "cible": "15" },
-  "factureBureauM2": { "reel": "null", "cible": "5" },
-  "picElectrique": { "value": "null", "date": "null"},
-  "picThermique": { "value": "null", "date": "null"},
-  "tauxOccupation": "null"
+  "factureLogement": { "reel": "-", "cible": "45" },
+  "factureCommerceM2": { "reel": "-", "cible": "15" },
+  "factureBureauM2": { "reel": "-", "cible": "5" },
+  "picElectrique": { "value": "-", "date": "-"},
+  "picThermique": { "value": "-", "date": "-"},
+  "tauxOccupation": "-"
 }
 ```
 

@@ -16,20 +16,22 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutType": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "electrique": {
     "net": { "reel": "480", "cible": "500" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}]
   },
   "thermique": {
     "net": { "reel": "504", "cible": "526" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"autre": "2" }]
   }
 }
 ```
 
-Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.
+
+Pour chaque type d'énergie (`toutType`, `electrique`, `thermique`), le backend renvoie un tableau des facteurs d'écarts. Un facteur d'écart est répésenté par une clé et une valeur. Par exemple: `"meteo": "1"`. Le backend pourra renvoyer différents facteurs d'écart types par type d'énergie. En revanche, pour un mois donné et un type d'énergie donné (exemple: "thermique"), tous les lots disposeront des mêmes facteurs d'écarts.
 
 ## prodLotAnnee
 
@@ -48,18 +50,21 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutType": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "electrique": {
     "net": { "reel": "480", "cible": "500" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
   },
   "thermique": {
     "net": { "reel": "504", "cible": "526" },
-    "ecart": { "meteo": "1", "occupation": "0", "performance": "1" }
+    "ecarts": [{"autre": "2" }]
   }
 }
 ```
 
-Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "null" sont affectées aux données indisponibles ou incomplètes.
+Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.
+
+Pour chaque type d'énergie (`toutType`, `electrique`, `thermique`), le backend renvoie un tableau des facteurs d'écarts. Un facteur d'écart est répésenté par une clé et une valeur. Par exemple: `"meteo": "1"`. Le backend pourra renvoyer différents facteurs d'écart types par type d'énergie. En revanche, pour une année donnée et un type d'énergie donné (exemple: "thermique"), tous les lots disposeront des mêmes facteurs d'écarts.
+
 
