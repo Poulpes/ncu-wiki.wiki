@@ -16,31 +16,31 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutUsage": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "eclairage": {
     "net": { "reel": "4", "cible": "6" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "auxiliaire": {
     "net": { "reel": "40", "cible": "10" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "eauChaudeSanitaire": {
     "net": { "reel": "400", "cible": "450" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "chauffage": {
     "net": { "reel": "400", "cible": "450" },
-    "ecarts": [{"autre": "2" }]
+    "ecarts": [{"key": "autre", "value": "2" }]
   },
   "refroidissement": {
     "net": { "reel": "40", "cible": "10" },
-    "ecarts": [{"autre": "2" }]
+    "ecarts": [{"key": "autre", "value": "2" }]
   },
   "usageSpecifique": {
     "net": { "reel": "100", "cible": "100" },
-    "ecarts": [{"facteurX": "2" }]
+    "ecarts": [{"key": "facteurX", "value": "2" }]
   }
 }
 ```
@@ -71,31 +71,31 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutUsage": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "eclairage": {
     "net": { "reel": "4", "cible": "6" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "auxiliaire": {
     "net": { "reel": "40", "cible": "10" },
-    "ecarts": [{"facteurX": "2" }]
+    "ecarts": [{"key": "facteurX", "value": "2" }]
   },
   "eauChaudeSanitaire": {
     "net": { "reel": "400", "cible": "450" },
-    "ecarts": [{"facteurX": "2" }]
+    "ecarts": [{"key": "facteurX", "value": "2" }]
   },
   "chauffage": {
     "net": { "reel": "400", "cible": "450" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "refroidissement": {
     "net": { "reel": "40", "cible": "10" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "usageSpecifique": {
     "net": { "reel": "100", "cible": "100" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   }
 }
 ```

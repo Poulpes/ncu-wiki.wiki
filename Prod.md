@@ -16,15 +16,15 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutType": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "electrique": {
     "net": { "reel": "480", "cible": "500" },
-    "ecarts": [{ "meteo": "1"}]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "thermique": {
     "net": { "reel": "504", "cible": "526" },
-    "ecarts": [{"autre": "2" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   }
 }
 ```
@@ -50,15 +50,15 @@ La structure attendue pour cette ressource est la suivante:
   "categorie": "Logement",
   "toutType": {
     "net": { "reel": "984", "cible": "1026" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "electrique": {
     "net": { "reel": "480", "cible": "500" },
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "thermique": {
     "net": { "reel": "504", "cible": "526" },
-    "ecarts": [{"autre": "2" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   }
 }
 ```

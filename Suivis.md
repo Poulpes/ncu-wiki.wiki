@@ -15,19 +15,19 @@ La structure attendue pour cette ressource est la suivante:
   "objectif": "70",
   "enrQuartier": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "prod": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
@@ -47,19 +47,19 @@ Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont r
   "objectif": "70",
   "enrQuartier": {
     "taux": {"reel": "-", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "-"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "prod": {
     "net": {"reel": "-", "cible": "-"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
@@ -131,19 +131,19 @@ La structure attendue pour cette ressource est la suivante:
   "economieLogement": "54",
   "enrQuartier": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "prod": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },

@@ -85,19 +85,19 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
   "objectif": "70",
   "enrQuartier": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "prod": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
@@ -207,19 +207,19 @@ Lorsque l'année correspond à l'année de la `firstDate`, certains mois ne sont
   "economieLogement": "54",
   "enrQuartier": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "enrReseau": {
     "taux": {"reel": "32", "cible": "34"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "conso": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "prod": {
     "net": {"reel": "239", "cible": "1367"},
-    "ecarts": [{ "meteo": "1"}, {"occupation": "0"}, {"performance": "1" }]
+    "ecarts": [{ "key": "meteo", "value": "1"}, {"key": occupation", "value": "0"}, {"key": "performance", "value": "1" }]
   },
   "factureLogement": { "reel": "42", "cible": "45" },
   "factureCommerceM2": { "reel": "13", "cible": "15" },
