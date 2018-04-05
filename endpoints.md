@@ -8,7 +8,10 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 - [consoLotAnnee](Conso#consolotannee)
 - [prodLotMois](Prod#prodlotmois)
 - [prodLotAnnee](Prod#prodlotannee)
-- Ressources de mix énergétiques (_à définir_)
+- [instantMesure](Mix#instantmesure)
+- [instantMix](Mix#instantmix)
+- [bilanMixMois](Mix#bilanmixmois)
+- [bilanMixAnnee](Mix#bilanmixannee)
 
 
 ## Liste des enpoints utilisés
@@ -25,6 +28,10 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 | [`base_url/consoLotAnnee`](#base_urlconsolotannee) | Retourne les ressources `consoLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
 | [`base_url/prodLotMois`](#base_urlprodlotmois) | Retourne les ressources `prodLotMois` de tous les lots du projet pour un mois spécifié via les `params` |
 | [`base_url/prodLotAnnee`](#base_urlprodlotannee) | Retourne les ressources `prodLotAnnee` de tous les lots du projet pour une année spécifiée via les `params` |
+| [`base_url/instantMesure`](#base_urlinstantmesure) | Retourne les ressources `instantMesure` pour toutes les minutes d'un jour spécifié via les `params` |
+| [`base_url/instantMix`](#base_urlinstantmix) | Retourne la dernière ressource `instantMix` disponible en backend ou les dernières ressources disponibles depuis une minute spécifiée via les `params` |
+| [`base_url/bilanMixMois`](#base_urlbilanmixmois) | Retourne la ressource `bilanMixMois` pour le mois spécifié via les `params` |
+| [`base_url/bilanMixAnnee`](#base_urlbilanmixannee) | Retourne la ressource `bilanMixAnnee` pour l'année spécifiée via les `params` |
 
 
 ## base_url/auth/login
@@ -457,6 +464,284 @@ En fonction de la date de requête, toutes les années n'auront pas été calcul
     prodLotAnnee(lot 14, 2019),
     prodLotAnnee(lot 15, 2019)
   ]
+}
+```
+
+## base_url/instantMesure
+
+|  |  |
+| --- | --- |
+| **Endpoint** | `base_url/instantMesure` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
+| **Method** | `GET` |
+| **Params** | `jour` (REQUIRED) : Jour demandé au format 'YYYY-MM-DD'.<br>Exemple: `?jour=2018-03-28` |
+| **Description** | Retourne les ressources [`instantMesure`](mix#instantmesure) pour toutes les minutes du jour spécifié via les `params` |
+
+**Exemple de réponse**
+
+- Request: `base_url/instantMesure?jour=2018-03-28`
+
+- Response: Le backend répond avec les ressources `instantMesure` pour chaque minute de la journée du 28 Mars 2018, soit 24 * 60 = 1440 `instantMesure`, de 2018-03-28T00:00:00.000Z à 2018-03-28T23:59:00.000Z.
+
+```
+{
+  "jour": "2018-03-28",
+  "instantMesures": [
+    instantMesure(2018-03-28T00:00:00.000Z),
+    instantMesure(2018-03-28T00:01:00.000Z),
+    instantMesure(2018-03-28T00:02:00.000Z),
+    instantMesure(2018-03-28T00:03:00.000Z),
+    instantMesure(2018-03-28T00:04:00.000Z),
+    instantMesure(2018-03-28T00:05:00.000Z),
+    instantMesure(2018-03-28T00:06:00.000Z),
+    ...,
+    instantMesure(2018-03-28T23:59:00.000Z)
+  ]
+}
+```
+
+Lorsque le jour demandé est le jour en cours (aujourd'hui !), le backend répond avec toutes les "minutes" disponibles, a priori de 00:00:00 ce matin à la dernière minute disponible (+/- la minute "actuelle").
+
+Un exemple de réponse est fournie [ici](instant_mesures.json).
+
+### Usage du endpoint `base_url/instantMesure`
+
+Le endpoint `base_url/instantMesure` est utilisé de la manière suivante:
+
+- pour charger le graphique de puissance energetique du quartier pour un jour donné dans le passé. Le backend répond alors avec tous les points de la courbe. Lorsque l'utilisateur "déplace" le curseur le long de la courbe et sélectionne ainsi un nouvel instant (minute) d'observation:
+> - le graphique de puissance se met à jour sans besoin de requêtes supplémentaires
+> - la partie "droite" de l'onglet, c'est à dire le "donut" du mix energetique est mis à jour en requêtant le backend sur le endpoint `base_url/instantMix` à la valeur de l'instant demandé: `base_url/instantMix?instant=instantRequired`
+
+- pour charger le graphique de puissance energetique du quartier du jour en cours jusqu'au dernier instant disponible. Le backend répond alors avec tous les points de la courbe jusque au dernier instant calculé `lastMeasurePoint` (+/- l'instant présent). Une fois "chargé", les requêtes `base_url/instantMix?depuis=lastMeasurePoint` qui +/- partent toutes les minutes permettent:
+> - de mettre à jour en temps réel le graphique de puissance
+> - de mettre à jour en temps réel la partie "droite" de l'onglet, c'est à dire le "donut" du mix energetique
+
+
+## base_url/instantMix
+
+|  |  |
+| --- | --- |
+| **Endpoint** | `base_url/instantMix` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
+| **Method** | `GET` |
+| **Params** | `depuis` (OPTIONAL) : "Minute" après laquelle les ressources sont demandées au format ISO 8601.<br>Exemple: `?depuis=2018-03-28T15:03:00.000Z`<br>`instant` (OPTIONAL) : "Minute" spécifiquement demandée au format ISO 8601.<br>Exemple: `?instant=2018-03-28T15:28:00.000Z` |
+| **Description** | En fonction des `params` envoyés, retourne une ressource [`instantMix`](mix#instantmix) spécifique (`?instant=2018-03-28T15:28:00.000Z`), la dernière ressource instantMix disponible en backend ou les dernières ressources disponibles depuis la minute spécifiée via le params `depuis`. Ici, `la dernière` mesure disponible ou `les dernières` mesures disponibles sont à comprendre au sens de la ou les mesures disponibles les plus récentes. |
+
+**Exemple de réponse avec paramètre `instant`**
+
+- Request: `base_url/instantMix?instant=2018-03-28T15:28:00.000Z`
+
+- Response: Le backend répond avec la ressource `instantMix` correspondant au point de mesure calculé à 15:28 le 28 Mars 2018 (UTC 0). La réponse attendue aura la forme suivante:
+
+```
+{
+  "instantMix": [
+    instantMix(2018-03-28T15:28:00.000Z)
+  ]
+}
+```
+
+**Exemple de réponse sans paramètre**
+
+- Request: `base_url/instantMix`
+
+- Response: Le backend répond avec la ressource `instantMix` la plus récente. Mettons que nous sommes le 7 avril 2018 à 8h10 (UTC 0) au moment où cette requête est effectuée, on peut s'attendre à ce que la dernière ressource `instantMix` disponible date de 8h09. La réponse attendue aurait dans ce cas là, la forme suivante:
+
+```
+{
+  "instantMix": [
+    instantMix(2018-04-07T08:09:00.000Z)
+  ]
+}
+```
+
+**Exemple de réponse avec paramètre `depuis`**
+
+- Request: `base_url/instantMix?depuis=2018-04-07T08:09:00.000Z`
+
+- Response: Le backend répond avec la ressource `instantMix` la plus récente. Mettons que nous sommes le 7 avril 2018 à 8h13 (UTC 0) au moment où cette requête est effectuée, on peut s'attendre à ce que les dernières ressources `instantMix` disponibles depuis 8h09 correspondent aux minutes 8h10, 8h11 et 8h12. La réponse attendue aurait dans ce cas là, la forme suivante:
+
+```
+{
+  "instantMix": [
+    instantMix(2018-04-07T08:10:00.000Z),
+    instantMix(2018-04-07T08:11:00.000Z),
+    instantMix(2018-04-07T08:12:00.000Z)
+  ]
+}
+```
+
+### Usage du endpoint `base_url/instantMix`
+
+Le endpoint `base_url/instantMix` est utilisé de la manière suivante:
+
+- au chargement de l'app frontend, quand l'utilisateur se connecte, une requête `base_url/instantMix` est envoyée au backend. Elle permet de récupérer le dernier point de mesure disponible, qu'on peut note `lastMeasurePoint`
+
+- chaque minute une nouvelle requête est envoyée avec en paramètre la date du dernier point de mesure disponible dans l'app frontend `base_url/instantMix?depuis=lastMeasurePoint`. Le backend répond alors avec les dernièrs points de mesures disponibles, le frontend stockent ces derniers points et met à jour la référence `lastMeasurePoint` utilisée pour la prochaine requête.
+
+Si "tout se passe bien", en envoyant toutes les minutes une requête `base_url/instantMix?depuis=lastMeasurePoint`, le payload ne devrait contenir qu'un point: le dernier `instantMix` calculé. Néanmoins, si "des requêtes se perdent", le renvoi des derniers points depuis la derniere minute connue devrait permettre de "réconcilier" le temps réel.
+
+La figure suivante illustre le principe d'usage des endpoints `base_ulr/instantMix` et `base_ulr/instantMesure` pour l'onglet _Mix Energetique > Instanté_ regardé le jour en cours (prus ici au 18 mais 2017).
+
+[[/images/mix_instant_today.png]]
+
+
+## base_url/bilanMixMois
+
+|  |  |
+| --- | --- |
+| **Endpoint** | `base_url/bilanMixMois` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
+| **Method** | `GET` |
+| **Params** | `mois` (REQUIRED) : Numéro du mois demandé. _Les mois démarrent à 1 (Janvier)_<br>`annee` (REQUIRED) : Annee du mois demandé.<br>Exemple: `?annee=2019&mois=4` |
+| **Description** | Retourne une ressource [`bilanMixMois`](mix#bilanmixmois) pour un mois spécifié via les `params` |
+
+**Exemple de réponse**
+
+- Request: `base_url/bilanMixMois?annee=2018&mois=3`
+
+- Response: Le backend répond avec la ressource bilanMixMois correspondant au mois de mars 2018. Par exemple:
+
+```
+{
+  "annee": "2018",
+  "mois": "3",
+  "productions": {
+    "toutType": {
+      "prodNonENR": "1300",
+      "enrElectrique": "550",
+      "geothermie": "240",
+      "cogeneration": "100",
+      "photovoltaique": "90",
+      "enrExportee": "280",
+      "total": "2280"
+    },
+    "electrique": {
+      "prodNonENR": "600",
+      "enrElectrique": "550",
+      "geothermie": "0",
+      "cogeneration": "50",
+      "photovoltaique": "90",
+      "enrExportee": "180",
+      "total": "1470"
+    },
+    "thermique": {
+      "prodNonENR": "700",
+      "enrElectrique": "0",
+      "geothermie": "240",
+      "cogeneration": "50",
+      "photovoltaique": "0",
+      "enrExportee": "100",
+      "total": "1090"
+    }
+  },
+  "consommations": {
+    "toutType": {
+      "residences": "75",
+      "espacesPublics": "76",
+      "commerces": "110",
+      "cinema": "185",
+      "bureaux": "1454",
+      "autres": "100",
+      "total": "2000"
+    },
+    "electrique": {
+      "residences": "50",
+      "espacesPublics": "50",
+      "commerces": "90",
+      "cinema": "150",
+      "bureaux": "1054",
+      "autres": "100",
+      "total": "1494"
+    },
+    "thermique": {
+      "residences": "25",
+      "espacesPublics": "26",
+      "commerces": "20",
+      "cinema": "35",
+      "bureaux": "400",
+      "autres": "506"
+    }
+  }
+}
+```
+
+## base_url/bilanMixAnnee
+
+|  |  |
+| --- | --- |
+| **Endpoint** | `base_url/bilanMixAnnee` |
+| **Authorization** | `'Authorization': 'apiKey $apiKey'` |
+| **Method** | `GET` |
+| **Params** | `annee` (REQUIRED) : Année demandée.<br>Exemple: `?annee=2018` |
+| **Description** | Retourne une ressource [`bilanMixAnnee`](mix#bilanmixannee) pour une année spécifiée via les `params` |
+
+**Exemple de réponse**
+
+- Request: `base_url/bilanMixAnnee?annee=2018`
+
+- Response: Le backend répond avec la ressource bilanMixAnnee correspondant à l'année 2018. Par exemple:
+
+```
+{
+  "annee": "2018",
+  "productions": {
+    "toutType": {
+      "prodNonENR": "1300",
+      "enrElectrique": "550",
+      "geothermie": "240",
+      "cogeneration": "100",
+      "photovoltaique": "90",
+      "enrExportee": "280",
+      "total": "2280"
+    },
+    "electrique": {
+      "prodNonENR": "600",
+      "enrElectrique": "550",
+      "geothermie": "0",
+      "cogeneration": "50",
+      "photovoltaique": "90",
+      "enrExportee": "180",
+      "total": "1470"
+    },
+    "thermique": {
+      "prodNonENR": "700",
+      "enrElectrique": "0",
+      "geothermie": "240",
+      "cogeneration": "50",
+      "photovoltaique": "0",
+      "enrExportee": "100",
+      "total": "1090"
+    }
+  },
+  "consommations": {
+    "toutType": {
+      "residences": "75",
+      "espacesPublics": "76",
+      "commerces": "110",
+      "cinema": "185",
+      "bureaux": "1454",
+      "autres": "100",
+      "total": "2000"
+    },
+    "electrique": {
+      "residences": "50",
+      "espacesPublics": "50",
+      "commerces": "90",
+      "cinema": "150",
+      "bureaux": "1054",
+      "autres": "100",
+      "total": "1494"
+    },
+    "thermique": {
+      "residences": "25",
+      "espacesPublics": "26",
+      "commerces": "20",
+      "cinema": "35",
+      "bureaux": "400",
+      "autres": "506"
+    }
+  }
 }
 ```
 
