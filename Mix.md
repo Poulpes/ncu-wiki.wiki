@@ -182,7 +182,7 @@ La structure attendue pour cette ressource est la suivante:
 
 Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.
 
-Les valeurs champs "total" ou "enrExportee" devraient être dérivables du restes des valeurs (cf. [instantMix](#instantmixmois)). Pour autant, le frontend ne réalise pas ces calculs, le backend fournit directement les valeurs.
+Les valeurs champs "total" ou "enrExportee" devraient être dérivables du restes des valeurs (cf. [instantMix](#instantmix)). Pour autant, le frontend ne réalise pas ces calculs, le backend fournit directement les valeurs.
 
 ## bilanMixAnnee
 
@@ -257,4 +257,4 @@ La structure attendue pour cette ressource est la suivante:
 
 Lorsque des données sont indisponibles ou incomplètes, toutes les clés sont retournées et des valeurs "-" sont affectées aux données indisponibles ou incomplètes.
 
-Les valeurs champs "total" ou "enrExportee" devraient être dérivables du restes des valeurs (cf. [instantMix](#instantmixmois)). Pour autant, le frontend ne réalise pas ces calculs, le backend fournit directement les valeurs.
+Les valeurs champs "total" ou "enrExportee" devraient être dérivables du restes des valeurs (cf. [instantMix](#instantmix)). Pour autant, le frontend ne réalise pas ces calculs, le backend fournit directement les valeurs.

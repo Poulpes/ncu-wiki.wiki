@@ -20,3 +20,11 @@
   - [Ressources prodLotMois](Prod#prodlotmois)
 
   - [Ressources prodLotAnnee](Prod#prodlotannee)
+
+  - [Ressources instantMesure](Mixd#instantmesure)
+
+  - [Ressources instantMix](Mixd#instantmix)
+
+  - [Ressources bilanMixMois](Mixd#bilanmixmois)
+
+  - [Ressources bilanMixAnee](Mixd#bilanmixannee)
