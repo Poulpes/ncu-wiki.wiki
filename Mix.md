@@ -371,7 +371,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       },
       "autres": {
-        "toutLot": "506,
+        "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
           { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
@@ -379,7 +379,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       },
       "total": {
-        "toutLot": "506,
+        "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
           { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
@@ -750,7 +750,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       },
       "autres": {
-        "toutLot": "506,
+        "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
           { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
@@ -758,7 +758,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       },
       "total": {
-        "toutLot": "506,
+        "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
           { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
@@ -766,7 +766,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       }
     }
-  },
+  }
 }
 ```
 
@@ -1120,7 +1120,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       },
       "autres": {
-        "toutLot": "506,
+        "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
           { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
@@ -1128,7 +1128,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       },
       "total": {
-        "toutLot": "506,
+        "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
           { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
@@ -1136,7 +1136,7 @@ La structure attendue pour cette ressource est la suivante:
         ]
       }
     }
-  },
+  }
 }
 ```
 
