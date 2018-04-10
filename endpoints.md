@@ -608,59 +608,354 @@ La figure suivante illustre le principe d'usage des endpoints `base_ulr/instantM
   "mois": "3",
   "productions": {
     "toutType": {
-      "prodNonENR": "1300",
-      "enrElectrique": "550",
-      "geothermie": "240",
-      "cogeneration": "100",
-      "photovoltaique": "90",
-      "enrExportee": "280",
-      "total": "2280"
+      "prodNonENR": {
+        "toutLot": "1300",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "600" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "400" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "300" }
+        ]
+      },
+      "enrElectrique": {
+        "toutLot": "550",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "300" },
+          { "lot": "5 Log", "numeroLot": "5", "categorie": "Logements", "valeur": "150" }
+        ]
+      },
+      "geothermie": {
+        "toutLot": "240",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "40" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "100" }
+        ]
+      },
+      "cogeneration": {
+        "toutLot": "100",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "photovoltaique": {
+        "toutLot": "90",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "30" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "30" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "30" }
+        ]
+      },
+      "enrExportee": {
+        "toutLot": "280",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "80" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "200" }
+        ]
+      },
+      "total": {
+        "toutLot": "2280"
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "1500" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "600" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "180" }
+        ]
+      }
     },
     "electrique": {
-      "prodNonENR": "600",
-      "enrElectrique": "550",
-      "geothermie": "0",
-      "cogeneration": "50",
-      "photovoltaique": "90",
-      "enrExportee": "180",
-      "total": "1470"
+      "prodNonENR": {
+        "toutLot": "600",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "200" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
+        ]
+      },
+      "enrElectrique": {
+        "toutLot": "550",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "150" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
+        ]
+      },
+      "geothermie": {
+        "toutLot": "0",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "cogeneration": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "10" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "30" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
+        ]
+      },
+      "photovoltaique": {
+        "toutLot": "90",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "30" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "30" }
+        ]
+      },
+      "enrExportee": {
+        "toutLot": "180",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "60" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "60" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "60" }
+        ]
+      },
+      "total": {
+        "toutLot": "1470",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "70" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1000" }
+        ]
+      }
     },
     "thermique": {
-      "prodNonENR": "700",
-      "enrElectrique": "0",
-      "geothermie": "240",
-      "cogeneration": "50",
-      "photovoltaique": "0",
-      "enrExportee": "100",
-      "total": "1090"
+      "prodNonENR": {
+        "toutLot": "700",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "200" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "100" }
+        ]
+      },
+      "enrElectrique": {
+        "toutLot": "0",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "geothermie": {
+        "toutLot": "240",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "80" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "80" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "80" }
+        ]
+      },
+      "cogeneration": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
+        ]
+      },
+      "photovoltaique": {
+        "toutLot": "0",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "enrExportee": {
+        "toutLot": "100",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "70" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "total": {
+        "toutLot": "1090",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "900" }
+        ]
+      }
     }
   },
   "consommations": {
     "toutType": {
-      "residences": "75",
-      "espacesPublics": "76",
-      "commerces": "110",
-      "cinema": "185",
-      "bureaux": "1454",
-      "autres": "100",
-      "total": "2000"
+      "residences": {
+        "toutLot": "75",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "15" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "40" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
+        ]
+      },
+      "espacesPublics": {
+        "toutLot": "76",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "76" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "commerces": {
+        "toutLot": "110",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "10" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
+        ]
+      },
+      "cinema": {
+        "toutLot": "185",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "85" }
+        ]
+      },
+      "bureaux": {
+        "toutLot": "1454",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "50" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1004" }
+        ]
+      },
+      "autres": {
+        "toutLot": "100",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "10" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "total": {
+        "toutLot": "2000",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "800" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
+        ]
+      }
     },
     "electrique": {
-      "residences": "50",
-      "espacesPublics": "50",
-      "commerces": "90",
-      "cinema": "150",
-      "bureaux": "1054",
-      "autres": "100",
-      "total": "1494"
+      "residences": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "50" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "espacesPublics": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "50" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "commerces": {
+        "toutLot": "90",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "cinema": {
+        "toutLot": "150",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "60" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "bureaux": {
+        "toutLot": "1054",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "1000" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "4" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
+        ]
+      },
+      "autres": {
+        "toutLot": "100",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "total": {
+        "toutLot": "2000",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "800" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
+        ]
+      }
     },
     "thermique": {
-      "residences": "25",
-      "espacesPublics": "26",
-      "commerces": "20",
-      "cinema": "35",
-      "bureaux": "400",
-      "autres": "506"
+      "residences": {
+        "toutLot": "25",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "25" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "espacesPublics": {
+        "toutLot": "26",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "26" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "commerces": {
+        "toutLot": "20",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
+        ]
+      },
+      "cinema": {
+        "toutLot": "35",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "35" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "bureaux": {
+        "toutLot": "400",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "40" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "260" }
+        ]
+      },
+      "autres": {
+        "toutLot": "506",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
+        ]
+      },
+      "total": {
+        "toutLot": "506",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
+        ]
+      }
     }
   }
 }
@@ -687,59 +982,354 @@ La figure suivante illustre le principe d'usage des endpoints `base_ulr/instantM
   "annee": "2018",
   "productions": {
     "toutType": {
-      "prodNonENR": "1300",
-      "enrElectrique": "550",
-      "geothermie": "240",
-      "cogeneration": "100",
-      "photovoltaique": "90",
-      "enrExportee": "280",
-      "total": "2280"
+      "prodNonENR": {
+        "toutLot": "1300",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "600" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "400" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "300" }
+        ]
+      },
+      "enrElectrique": {
+        "toutLot": "550",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "300" },
+          { "lot": "5 Log", "numeroLot": "5", "categorie": "Logements", "valeur": "150" }
+        ]
+      },
+      "geothermie": {
+        "toutLot": "240",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "40" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "100" }
+        ]
+      },
+      "cogeneration": {
+        "toutLot": "100",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "photovoltaique": {
+        "toutLot": "90",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "30" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "30" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "30" }
+        ]
+      },
+      "enrExportee": {
+        "toutLot": "280",
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "80" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "200" }
+        ]
+      },
+      "total": {
+        "toutLot": "2280"
+        "partLot": [
+          { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "1500" },
+          { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "600" },
+          { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "180" }
+        ]
+      }
     },
     "electrique": {
-      "prodNonENR": "600",
-      "enrElectrique": "550",
-      "geothermie": "0",
-      "cogeneration": "50",
-      "photovoltaique": "90",
-      "enrExportee": "180",
-      "total": "1470"
+      "prodNonENR": {
+        "toutLot": "600",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "200" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
+        ]
+      },
+      "enrElectrique": {
+        "toutLot": "550",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "150" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
+        ]
+      },
+      "geothermie": {
+        "toutLot": "0",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "cogeneration": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "10" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "30" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
+        ]
+      },
+      "photovoltaique": {
+        "toutLot": "90",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "30" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "30" }
+        ]
+      },
+      "enrExportee": {
+        "toutLot": "180",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "60" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "60" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "60" }
+        ]
+      },
+      "total": {
+        "toutLot": "1470",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "70" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1000" }
+        ]
+      }
     },
     "thermique": {
-      "prodNonENR": "700",
-      "enrElectrique": "0",
-      "geothermie": "240",
-      "cogeneration": "50",
-      "photovoltaique": "0",
-      "enrExportee": "100",
-      "total": "1090"
+      "prodNonENR": {
+        "toutLot": "700",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "200" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "100" }
+        ]
+      },
+      "enrElectrique": {
+        "toutLot": "0",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "geothermie": {
+        "toutLot": "240",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "80" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "80" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "80" }
+        ]
+      },
+      "cogeneration": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
+        ]
+      },
+      "photovoltaique": {
+        "toutLot": "0",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "enrExportee": {
+        "toutLot": "100",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "70" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "total": {
+        "toutLot": "1090",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "900" }
+        ]
+      }
     }
   },
   "consommations": {
     "toutType": {
-      "residences": "75",
-      "espacesPublics": "76",
-      "commerces": "110",
-      "cinema": "185",
-      "bureaux": "1454",
-      "autres": "100",
-      "total": "2000"
+      "residences": {
+        "toutLot": "75",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "15" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "40" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
+        ]
+      },
+      "espacesPublics": {
+        "toutLot": "76",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "76" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "commerces": {
+        "toutLot": "110",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "10" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
+        ]
+      },
+      "cinema": {
+        "toutLot": "185",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "85" }
+        ]
+      },
+      "bureaux": {
+        "toutLot": "1454",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "50" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1004" }
+        ]
+      },
+      "autres": {
+        "toutLot": "100",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "10" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "total": {
+        "toutLot": "2000",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "800" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
+        ]
+      }
     },
     "electrique": {
-      "residences": "50",
-      "espacesPublics": "50",
-      "commerces": "90",
-      "cinema": "150",
-      "bureaux": "1054",
-      "autres": "100",
-      "total": "1494"
+      "residences": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "50" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "espacesPublics": {
+        "toutLot": "50",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "50" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "commerces": {
+        "toutLot": "90",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "cinema": {
+        "toutLot": "150",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "60" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "bureaux": {
+        "toutLot": "1054",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "1000" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "4" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
+        ]
+      },
+      "autres": {
+        "toutLot": "100",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "total": {
+        "toutLot": "2000",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "800" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
+        ]
+      }
     },
     "thermique": {
-      "residences": "25",
-      "espacesPublics": "26",
-      "commerces": "20",
-      "cinema": "35",
-      "bureaux": "400",
-      "autres": "506"
+      "residences": {
+        "toutLot": "25",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "25" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "espacesPublics": {
+        "toutLot": "26",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "26" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "commerces": {
+        "toutLot": "20",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
+        ]
+      },
+      "cinema": {
+        "toutLot": "35",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "35" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "0" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
+        ]
+      },
+      "bureaux": {
+        "toutLot": "400",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "40" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "260" }
+        ]
+      },
+      "autres": {
+        "toutLot": "506",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
+        ]
+      },
+      "total": {
+        "toutLot": "506",
+        "parLot": [
+          { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
+          { "lot": "4 Log", "numero": "4", "categorie": "Logements", "valeur": "100" },
+          { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
+        ]
+      }
     }
   }
 }
