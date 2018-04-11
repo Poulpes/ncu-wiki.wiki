@@ -37,8 +37,11 @@ La structure attendue pour cette ressource est la suivante:
   "temperature": "15",
   "meteoUrlIcon": "http://icons.wunderground.com/graphics/conds/nt_rain.GIF",
   "productions": {
-    "toutType": {
-      "prodNonENR": {
+    "toutType": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "1300",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "600" },
@@ -46,7 +49,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "300" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "550",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -54,7 +60,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Log", "numeroLot": "5", "categorie": "Logements", "valeur": "150" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "240",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -62,7 +71,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "100" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "100",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -70,7 +82,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "90",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "30" },
@@ -78,7 +93,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "30" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "280",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "0" },
@@ -86,17 +104,23 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "total": {
-        "toutLot": "2280"
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
+        "toutLot": "2280",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "1500" },
           { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "600" },
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "180" }
         ]
       }
-    },
-    "electrique": {
-      "prodNonENR": {
+    ],
+    "electrique": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "600",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -104,7 +128,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "550",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -112,7 +139,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -120,7 +150,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "10" },
@@ -128,7 +161,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "90",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
@@ -136,7 +172,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "30" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "180",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "60" },
@@ -144,7 +183,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "60" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "1470",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
@@ -152,9 +194,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1000" }
         ]
       }
-    },
-    "thermique": {
-      "prodNonENR": {
+    ],
+    "thermique": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "700",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -162,7 +207,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "100" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -170,7 +218,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "240",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "80" },
@@ -178,7 +229,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "80" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -186,7 +240,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -194,7 +251,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
@@ -202,7 +262,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "1090",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -210,11 +273,14 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "900" }
         ]
       }
-    }
+    ]
   },
   "consommations": {
-    "toutType": {
-      "residences": {
+    "toutType": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "75",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "15" },
@@ -222,7 +288,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "76",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "76" },
@@ -230,7 +299,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "110",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -238,7 +310,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "185",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -246,7 +321,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "85" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "1454",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
@@ -254,7 +332,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1004" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -262,7 +343,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "2000",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -270,9 +354,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
         ]
       }
-    },
-    "electrique": {
-      "residences": {
+    ],
+    "electrique": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "50" },
@@ -280,7 +367,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -288,7 +378,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "90",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -296,7 +389,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "150",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -304,7 +400,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "1054",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "1000" },
@@ -312,7 +411,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -320,7 +422,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "2000",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -328,9 +433,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
         ]
       }
-    },
-    "thermique": {
-      "residences": {
+    ],
+    "thermique": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "25",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "25" },
@@ -338,7 +446,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "26",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -346,7 +457,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "20",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -354,7 +468,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "35",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "35" },
@@ -362,7 +479,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "400",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "40" },
@@ -370,7 +490,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "260" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -378,7 +501,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -386,7 +512,7 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
         ]
       }
-    }
+    ]
   }
 }
 ```
@@ -416,8 +542,11 @@ La structure attendue pour cette ressource est la suivante:
   "annee": "2018",
   "mois": "4",
   "productions": {
-    "toutType": {
-      "prodNonENR": {
+    "toutType": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "1300",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "600" },
@@ -425,7 +554,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "300" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "550",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -433,7 +565,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Log", "numeroLot": "5", "categorie": "Logements", "valeur": "150" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "240",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -441,7 +576,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "100" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "100",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -449,7 +587,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "90",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "30" },
@@ -457,7 +598,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "30" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "280",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "0" },
@@ -465,17 +609,23 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "total": {
-        "toutLot": "2280"
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
+        "toutLot": "2280",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "1500" },
           { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "600" },
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "180" }
         ]
       }
-    },
-    "electrique": {
-      "prodNonENR": {
+    ],
+    "electrique": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "600",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -483,7 +633,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "550",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -491,7 +644,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -499,7 +655,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "10" },
@@ -507,7 +666,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "90",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
@@ -515,7 +677,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "30" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "180",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "60" },
@@ -523,7 +688,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "60" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "1470",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
@@ -531,9 +699,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1000" }
         ]
       }
-    },
-    "thermique": {
-      "prodNonENR": {
+    ],
+    "thermique": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "700",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -541,7 +712,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "100" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -549,7 +723,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "240",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "80" },
@@ -557,7 +734,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "80" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -565,7 +745,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -573,7 +756,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
@@ -581,7 +767,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "1090",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -589,11 +778,14 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "900" }
         ]
       }
-    }
+    ]
   },
   "consommations": {
-    "toutType": {
-      "residences": {
+    "toutType": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "75",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "15" },
@@ -601,7 +793,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "76",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "76" },
@@ -609,7 +804,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "110",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -617,7 +815,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "185",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -625,7 +826,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "85" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "1454",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
@@ -633,7 +837,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1004" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -641,7 +848,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "2000",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -649,9 +859,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
         ]
       }
-    },
-    "electrique": {
-      "residences": {
+    ],
+    "electrique": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "50" },
@@ -659,7 +872,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -667,7 +883,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "90",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -675,7 +894,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "150",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -683,7 +905,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "1054",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "1000" },
@@ -691,7 +916,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -699,7 +927,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "2000",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -707,9 +938,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
         ]
       }
-    },
-    "thermique": {
-      "residences": {
+    ],
+    "thermique": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "25",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "25" },
@@ -717,7 +951,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "26",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -725,7 +962,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "20",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -733,7 +973,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "35",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "35" },
@@ -741,7 +984,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "400",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "40" },
@@ -749,7 +995,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "260" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -757,7 +1006,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -765,7 +1017,7 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
         ]
       }
-    }
+    ]
   }
 }
 ```
@@ -786,8 +1038,11 @@ La structure attendue pour cette ressource est la suivante:
 {
   "annee": "2018",
   "productions": {
-    "toutType": {
-      "prodNonENR": {
+    "toutType": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "1300",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "600" },
@@ -795,7 +1050,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "300" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "550",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -803,7 +1061,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Log", "numeroLot": "5", "categorie": "Logements", "valeur": "150" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "240",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -811,7 +1072,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "100" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "100",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "100" },
@@ -819,7 +1083,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "90",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "30" },
@@ -827,7 +1094,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "30" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "280",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "0" },
@@ -835,17 +1105,23 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "total": {
-        "toutLot": "2280"
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
+        "toutLot": "2280",
         "partLot": [
           { "lot": "3 Log", "numeroLot": "3", "categorie": "Logements", "valeur": "1500" },
           { "lot": "4 Log", "numeroLot": "4", "categorie": "Logements", "valeur": "600" },
           { "lot": "5 Bur", "numeroLot": "5", "categorie": "Bureaux", "valeur": "180" }
         ]
       }
-    },
-    "electrique": {
-      "prodNonENR": {
+    ],
+    "electrique": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "600",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -853,7 +1129,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "550",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -861,7 +1140,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "200" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -869,7 +1151,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "10" },
@@ -877,7 +1162,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "90",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
@@ -885,7 +1173,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "30" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "180",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "60" },
@@ -893,7 +1184,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "60" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "1470",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
@@ -901,9 +1195,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1000" }
         ]
       }
-    },
-    "thermique": {
-      "prodNonENR": {
+    ],
+    "thermique": [
+      {
+        "key": "prodNonENR",
+        "label": "Prod. non-EnR",
+        "icon": "prodNonENRIcon",
         "toutLot": "700",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "200" },
@@ -911,7 +1208,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "100" }
         ]
       },
-      "enrElectrique": {
+      {
+        "key": "enrElectrique",
+        "label": "EnR Réseau Elect",
+        "icon": "enrElectriqueIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -919,7 +1219,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "geothermie": {
+      {
+        "key": "geothermie",
+        "label": "Géothermie",
+        "icon": "geothermieIcon",
         "toutLot": "240",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "80" },
@@ -927,7 +1230,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "80" }
         ]
       },
-      "cogeneration": {
+      {
+        "key": "cogeneration",
+        "label": "Cogénération",
+        "icon": "cogenerationIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -935,7 +1241,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
         ]
       },
-      "photovoltaique": {
+      {
+        "key": "photovoltaique",
+        "label": "Photovoltaïque",
+        "icon": "photovoltaiqueIcon",
         "toutLot": "0",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -943,7 +1252,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "enrExportee": {
+      {
+        "key": "enrExportee",
+        "label": "Energie exportée",
+        "icon": "enrExporteeIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "30" },
@@ -951,7 +1263,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "1090",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -959,11 +1274,14 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "900" }
         ]
       }
-    }
+    ]
   },
   "consommations": {
-    "toutType": {
-      "residences": {
+    "toutType": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "75",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "15" },
@@ -971,7 +1289,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "76",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "76" },
@@ -979,7 +1300,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "110",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -987,7 +1311,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "10" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "185",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -995,7 +1322,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "85" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "1454",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "400" },
@@ -1003,7 +1333,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1004" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -1011,7 +1344,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "2000",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -1019,9 +1355,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
         ]
       }
-    },
-    "electrique": {
-      "residences": {
+    ],
+    "electrique": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "50" },
@@ -1029,7 +1368,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "50",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -1037,7 +1379,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "90",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -1045,7 +1390,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "150",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -1053,7 +1401,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "1054",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "1000" },
@@ -1061,7 +1412,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "50" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "100",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -1069,7 +1423,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "2000",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -1077,9 +1434,12 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "1110" }
         ]
       }
-    },
-    "thermique": {
-      "residences": {
+    ],
+    "thermique": [
+      {
+        "key": "residences",
+        "label": "residences",
+        "icon": "residencesIcon",
         "toutLot": "25",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "25" },
@@ -1087,7 +1447,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "espacesPublics": {
+      {
+        "key": "espacesPublics",
+        "label": "espacesPublics",
+        "icon": "espacesPublicsIcon",
         "toutLot": "26",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "90" },
@@ -1095,7 +1458,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "commerces": {
+      {
+        "key": "commerces",
+        "label": "commerces",
+        "icon": "commercesIcon",
         "toutLot": "20",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "0" },
@@ -1103,7 +1469,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "20" }
         ]
       },
-      "cinema": {
+      {
+        "key": "cinema",
+        "label": "cinema",
+        "icon": "cinemaIcon",
         "toutLot": "35",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "35" },
@@ -1111,7 +1480,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "0" }
         ]
       },
-      "bureaux": {
+      {
+        "key": "bureaux",
+        "label": "bureaux",
+        "icon": "bureauxIcon",
         "toutLot": "400",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "40" },
@@ -1119,7 +1491,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "260" }
         ]
       },
-      "autres": {
+      {
+        "key": "autres",
+        "label": "autres",
+        "icon": "autresIcon",
         "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -1127,7 +1502,10 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
         ]
       },
-      "total": {
+      {
+        "key": "total",
+        "label": "total",
+        "icon": "totalIcon",
         "toutLot": "506",
         "parLot": [
           { "lot": "3 Log", "numero": "3", "categorie": "Logements", "valeur": "100" },
@@ -1135,7 +1513,7 @@ La structure attendue pour cette ressource est la suivante:
           { "lot": "5 Bur", "numero": "5", "categorie": "Bureaux", "valeur": "306" }
         ]
       }
-    }
+    ]
   }
 }
 ```
