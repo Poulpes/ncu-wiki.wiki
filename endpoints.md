@@ -57,6 +57,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
   "config": {
     "objectif": "70",
     "firstDate": "2018-05-11T09:00:00.000Z",
+    "contacts": "http://www.poulpe.co"
   }
 }
 ```
@@ -67,6 +68,7 @@ Les différents endpoints sont listés et détaillés ci-dessous. Ils permettent
 - la clé `conig` permet de récupérer des paramètres globaux pour l'application.
   - `objectif` correspond à l'objectif d'ENR global du projet.
   - `firstDate` renvoie la première date disponible. C'est à dire la plus ancienne date pour laquelle le backend dispose de valeurs. Pour les dates antérieures à cette date, il ne sert à rien de requêter le backend. De la même manière, l'app de front ne propose pas de "naviguer" au dela de cette date.
+  - `contacts` renvoie l'url du fichier de contacts.
 
 
 ## base_url/suiviMois
